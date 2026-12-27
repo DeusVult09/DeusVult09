@@ -21,3 +21,12 @@ I'm a full-stack developer based in Kraków, Poland, focused on building reliabl
 - 🎱 Playing 8/9-ball American Pool
 - ♟️ Following chess & problem-solving challenges
 - 🌍 Traveling & learning languages
+
+
+📫 Connect with me
+
+- LinkedIn: linkedin.com/in/zarifa-mamadalieva-009bb51b2
+- Email: mamadalievazara@gmail.com
+
+🔔 Open to Ruby on Rails, Backend/Full-Stack roles in Poland or worldwide. Feel free to reach me out. I would love to connect!
+
