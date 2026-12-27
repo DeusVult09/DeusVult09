@@ -1,6 +1,6 @@
-## Hi there, I am Zarifa 👋
-
-Junior Ruby on Rails Developer | Full-Stack Web Developer | Backend-Focused
+# Hi there, I am Zarifa 👋
+ 
+## Junior Ruby on Rails Developer | Full-Stack Web Developer | Backend-Focused
 
 I'm a full-stack developer based in Kraków, Poland, focused on building reliable database-backed web applications and REST APIs with Ruby on Rails and PostgreSQL. I enjoy clean backend architecture, debugging real edge cases and turning ideas into working products.
 
@@ -23,7 +23,7 @@ I'm a full-stack developer based in Kraków, Poland, focused on building reliabl
 - 🌍 Traveling & learning languages
 
 
-📫 Connect with me
+📮 Connect with me
 
 - LinkedIn: www.linkedin.com/in/zarifa-mamadalieva-009bb51b2
 - Email: mamadalievazara@gmail.com
