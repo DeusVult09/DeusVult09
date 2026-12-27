@@ -25,8 +25,11 @@ I'm a full-stack developer based in Kraków, Poland, focused on building reliabl
 
 📫 Connect with me
 
-- LinkedIn: linkedin.com/in/zarifa-mamadalieva-009bb51b2
+- LinkedIn: www.linkedin.com/in/zarifa-mamadalieva-009bb51b2
 - Email: mamadalievazara@gmail.com
 
 🔔 Open to Ruby on Rails, Backend/Full-Stack roles in Poland or worldwide. Feel free to reach me out. I would love to connect!
 
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=deusvult09&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=deusvult09&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=deusvult09&layout=compact&theme=tokyonight)
